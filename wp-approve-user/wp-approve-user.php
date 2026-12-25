@@ -3,7 +3,7 @@
  * Plugin Name: WP Approve User
  * Plugin URI:  http://en.wp.obenland.it/wp-approve-user/#utm_source=wordpress&utm_medium=plugin&utm_campaign=wp-approve-user
  * Description: Adds action links to user table to approve or unapprove user registrations.
- * Version:     14
+ * Version:     15
  * Author:      Konstantin Obenland
  * Author URI:  http://en.wp.obenland.it/#utm_source=wordpress&utm_medium=plugin&utm_campaign=wp-approve-user
  * Text Domain: wp-approve-user
@@ -17,11 +17,10 @@
 
 if ( ! get_option( 'users_can_register' ) ) {
 	require_once __DIR__ . '/noop.php';
-	return;
 }
 
 // Define the current version for upgrades.
-$wpau_db_version = 13;
+$wpau_db_version = 14;
 
 if ( ! class_exists( 'Obenland_Wp_Plugins_V5' ) ) {
 	require_once __DIR__ . '/class-obenland-wp-plugins-v5.php';

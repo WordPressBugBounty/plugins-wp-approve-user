@@ -1,4 +1,0 @@
-{
-    "extends": "@wordpress/scripts/config/.markdownlint.json",
-    "MD024": { "siblings_only": true }
-}
